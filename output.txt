@@ -1,0 +1,7 @@
+alice отправил: привет, Боб
+bob получил: alice: привет, Боб
+bob отправил: привет, Алиса
+alice получил: bob: привет, Алиса
+alice: ping -> pong 'check'
+alice: close 1000 подтверждён
+bob: close 1000 подтверждён

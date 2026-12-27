@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package chat;
+
+enum Role {
+  ROLE_UNSPECIFIED = 0;
+  ROLE_USER = 1;
+  ROLE_ADMIN = 2;
+}
+
+message User {
+  uint32 id = 1;
+  string name = 2;
+  Role role = 3;
+}
+
+message Message {
+  uint64 id = 1;
+  User author = 2;
+  string text = 3;
+  int64 sent_at = 4;
+  repeated string tags = 5;
+}
+
+message History {
+  repeated Message messages = 1;
+}
